@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hey, I'm Sunaina Kakran 👋
 
-<!--
-**sunaina-01/sunaina-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+I'm a third-year Computer Science Engineering student passionate about Python, Machine Learning and Data Analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring technology, solving problems and building practical projects.
+
+## 💻 Technical Skills
+- Python Programming
+- Machine Learning
+- Random Forest
+- CatBoost
+- XGBoost
+- Data Analysis
+- Feature Selection
+
+## 🚀 Academic Projects
+
+**Wine Quality Prediction**
+- Machine learning-based wine quality prediction.
+- Comparative analysis of Random Forest, CatBoost and XGBoost.
+- Exploring feature selection and model performance.
+
+## 📚 Training
+**Python Micro Degree – EdYoda**
+June 2025
+
+## 🔍 Areas of Interest
+- GitHub Repository Analysis
+- Source Code Quality
+- Data Redundancy Detection
+- Dimensionality Reduction
+- Information Security
+
+## 🌱 Currently Learning
+- Git & GitHub
+- Python Automation
+- Secure Coding Fundamentals
+
+## 📫 Connect With Me
+GitHub: https://github.com/sunaina-01
